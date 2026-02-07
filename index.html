@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML&JS Program</title>
+</head>
+<body>
+    <script>
+        document.write("<h2>Hello World!</h2>")
+        function greet(){
+            alert("Ready to greet!!")
+            let greetMessage = document.getElementById("greetName").innerHTML="Hello Akshaya, Happy Coding!!"
+            alert("Greeting Message \n" + greetMessage)
+        }
+        let person = {name:"Akshaya" , age:27}
+        document.write("<p>" +"My name is " + person.name + ", and I'm " + person.age + "years old." +"</p>")  
+    </script> 
+    
+    <button id="click" onclick="greet()">Click</button> 
+    <h2 id="greetName">Hi</h2>
+</body>
+</html>

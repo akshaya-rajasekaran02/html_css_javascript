@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methods</title>
+</head>
+<body>
+    <script>
+        function changeStyle(){
+            let data1 = document.getElementsByTagName("p")
+            data1[0].style.color="Violet";
+            data1[1].style.color="Indigo";
+            data1[2].style.color="Blue";
+            data1[3].style.color="Green";
+            data1[4].style.color="Yellow";
+            data1[5].style.color="Orange";
+            data1[6].style.color="Red";
+            
+            // for(let i=0; i<data1.length;i++){
+            //     data1[i].style.color="Red";
+            // }
+        }
+    </script>
+    <p>Violet</p>
+    <p>Indigo</p>
+    <p>Blue</p>    
+    <p>Green</p>
+    <p>Yellow</p>
+    <p>Orange</p>
+    <p>Red</p>
+    <button onclick="changeStyle()">Click</button>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JFS Todo Task</title>
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        .container{
+            background: white;
+            width: 350px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            text-align: center;
+            color: #333;
+        }
+
+        input{
+            width: 70%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            outline: none;
+        }
+
+        button{
+            padding: 8px 12px;
+            margin-left: 5px;
+            border: none;
+            border-radius: 4px;
+            background-color: #007bff;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #0056b3;
+        }
+
+        ul{
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+
+        li{
+            padding: 8px;
+            margin-bottom: 8px;
+            background: #ffecec;
+            border-radius: 4px;
+            cursor: pointer;
+            color: red;
+        }
+
+        li:hover{
+            background: #ffd6d6;
+        }
+
+        .completed{
+            text-decoration: line-through;
+            color: green;
+            background: #e6ffe6;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Java Full-Stack Todo Task</h2>
+
+        <input id="userInput" placeholder="Enter the task"/>
+        <button id="addTaskBtn">Add</button>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script>
+        let userInput = document.getElementById("userInput")
+        let addTask = document.getElementById("addTaskBtn")
+        let taskList = document.getElementById("taskList")
+
+        addTask.addEventListener("click",function(){
+            let data = userInput.value;
+
+            if(data=="")
+                return;
+            
+            let list = document.createElement("li");
+            list.innerText = data;
+            taskList.appendChild(list);
+            userInput.value="";
+
+            list.addEventListener("click",function(){
+                list.classList.toggle("completed")
+            })
+        })
+    </script>
+</body>
+</html>

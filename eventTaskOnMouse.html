@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function mouseOver() {
+        document.getElementById("flower").src = "flower2.jpg";
+      }
+      function mouseOut() {
+        document.getElementById("flower").src = "flower3.jpg";
+      }
+      function mouseLeave(){
+        document.getElementById("flower").src = "flower4.jpg";
+      }
+      function mouseUp(){
+        document.getElementById("flower").src = "flower5.jpg";
+      }
+    </script>
+    <!-- onMouseOver and onMouseOut -->
+    <img id="flower" onmouseover="mouseOver()" onmouseout="mouseOut()" onmouseleave="mouseLeave()"  onmouseup="mouseUp()" src="flower1.jpg" width="300" />
+  </body>
+</html>
